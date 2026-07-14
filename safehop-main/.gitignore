@@ -1,0 +1,28 @@
+# Virtual environments
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+
+# VS Code
+.vscode/
+
+# Output
+output/
+
+# Generated files
+alert_*.png
+temp_voice.wav
+mic_test.wav
+
+# Vosk model
+vosk-model-small-en-us-0.15/
+
+# OS
+.DS_Store
+Thumbs.db
+
+tf28/
+*.png
